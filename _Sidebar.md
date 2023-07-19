@@ -1,0 +1,6 @@
+# Assignment 1.3: Logistic Regression for Predicting Customer Responses to a Personal Loan Campaign
+
+## Problem Statement
+Our objective is to create a model that forecasts the propensity (probability) of customers responding to a personal loan campaign. We will utilize logistic regression for this purpose. The outcomes will be categorized, and the factors influencing the answer will be found using the model's probability. In essence, we aim to build a model that identifies clients who are most likely to accept the loan offer in upcoming personal loan campaigns.
+
+This is a classification problem where the target variable is binary - indicating whether a customer responded to the loan campaign or not. The logistic regression model will help us estimate the probability of a customer responding positively to the campaign, based on several predictor variables like age, income, credit score, etc. The model's output can then be used to rank customers by their likelihood of responding to the campaign, allowing us to target the customers most likely to accept the loan offer.
